@@ -1,0 +1,9 @@
+1. Extract this ZIP.
+2. Create a GitHub repository named ple-engineering-agent.
+3. Upload the CONTENTS of this folder, not the ZIP itself.
+4. Required root files: submission.yaml, serve.py, harness.py, LICENSE.
+5. Keep the subfolders and README.
+6. Replace artifacts/README.md with actual official eval/run.py output.
+7. Run official kit check and artifact validation.
+8. Replace all writeup placeholders with real results; add GitHub URL and 40-character commit SHA.
+9. Submit the Kaggle Writeup and add media/cover.png to the Media Gallery.

@@ -1,0 +1,4 @@
+# Verify these keys and the model identifier against the current official PLE schema.
+name: ple-engineering-agent
+model: google-cloud/gemini-3.8-flash
+description: Starter engineering agent harness for PLE

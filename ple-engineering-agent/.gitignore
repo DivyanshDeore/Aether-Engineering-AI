@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated evaluation artifacts: unignore only if rules require tracked outputs
+# artifacts/generated/
+
+# Temporary files
+tmp/
+temp/
